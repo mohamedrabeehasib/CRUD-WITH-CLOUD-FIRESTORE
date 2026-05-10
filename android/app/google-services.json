@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "15545098319",
+    "project_id": "fir-auth-githup",
+    "storage_bucket": "fir-auth-githup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15545098319:android:af00b97816f514c87a0a3a",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfK4G9OyK_pvM9DQ73Cty4SEMSJCKS-nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15545098319:android:68fb2a859943b3aa7a0a3a",
+        "android_client_info": {
+          "package_name": "com.example.firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfK4G9OyK_pvM9DQ73Cty4SEMSJCKS-nY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
